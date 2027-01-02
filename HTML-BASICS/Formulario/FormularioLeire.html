@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Survey</title>
+  </head>
+  <body>
+    <h1 id="title">Lets know you!</h1>
+    <p class="whisper"> This survey can help you find people with similar interests!</p>
+    <p id="description">
+      This is a survey to get to know you better. All the information provided
+      will NOT be saved.
+    </p>
+    <form id="survey-form">
+      <fieldset>
+        <label id="name-label" for="name">Name:</label>
+        <input
+          type="text"
+          name="name"
+          id="name"
+          placeholder="Enter your name"
+          required
+        /><br />
+        <label id="email-label" for="email">Email:</label>
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="Enter your email"
+          required
+        />
+        <br />
+        <label id="number-label" for="number">Age:</label>
+        <input
+          type="number"
+          name="age"
+          id="number"
+          placeholder="Enter your age"
+          min="13"
+          max="120"
+        /><br />
+      </fieldset>
+      <fieldset>
+        <label id="dropdown-label" for="dropdown">
+          Tell me about yourself:</label
+        >
+        <select name="dropdown" id="dropdown">
+          <option disable selected value>Favourite dessert</option>
+          <option value="icecream">Ice cream</option>
+          <option value="pudding">Pudding</option>
+          <option value="coulant">Coulant</option>
+          <option value="cake">Cake</option>
+          <option value="fruit">Fruit</option>
+          <option value="not">Not a dessert person</option>
+        </select>
+      </fieldset>
+      <fieldset>
+        <legend>Are you more of an outsider or more of an insider?</legend>
+        <label for="insider"
+          ><input
+            id="insider-person"
+            type="radio"
+            name="person-type"
+            class="inline"
+            checked
+          />
+          Insider, I prefer to work alone</label
+        >
+        <label for="outsider"
+          ><input
+            id="outsider-person"
+            type="radio"
+            name="person-type"
+            class="inline"
+          />
+          Outsider, I prefer to work in a team</label
+        >
+        <label for="both"
+          ><input
+            id="both-person"
+            type="radio"
+            name="person-type"
+            class="inline"
+          />
+          It depends on the day</label
+        >
+      </fieldset>
+      <fieldset class="form-element">
+        <legend>Do you have any hobbies or interests?</legend>
+        <label for="sports"
+          ><input
+            id="sports"
+            type="checkbox"
+            name="hobbie"
+            value="sports"
+            class="inline"
+          />
+          I ♥ playing sports and being active</label
+        >
+        <label for="books"
+          ><input
+            id="books"
+            type="checkbox"
+            name="hobbie"
+            value="books"
+            class="inline"
+          />
+          I ♥ reading books</label
+        >
+        <label for="digital"
+          ><input
+            id="digital"
+            type="checkbox"
+            name="hobbie"
+            value="digital"
+            class="inline"
+          />
+          I ♥ digital art like movies and TV shows</label
+        >
+        <label for="music"
+          ><input
+            id="music"
+            type="checkbox"
+            name="hobbie"
+            value="music"
+            class="inline"
+          />
+          I ♥ listening to music, I really enjoy every genre</label
+        >
+        <label for="traveling"
+          ><input
+            id="traveling"
+            type="checkbox"
+            name="hobbie"
+            value="traveling"
+            class="inline"
+          />
+          I ♥ traveling and discovering new places</label
+        >
+        <label for="cooking"
+          ><input
+            id="cooking"
+            type="checkbox"
+            name="hobbie"
+            value="cooking"
+            class="inline"
+          />
+          I ♥ cooking and trying new recipes</label
+        >
+        <label for="gaming"
+          ><input
+            id="gaming"
+            type="checkbox"
+            name="hobbie"
+            value="gaming"
+            class="inline"
+          />
+          I ♥ gaming</label
+        >
+      </fieldset>
+      <fieldset class="form-element">
+        <legend>Would you like to learn something new? Like what?</legend>
+        <textarea
+          id="wishes"
+          name="wishes"
+          placeholder="Write here something you want to learn..."
+        ></textarea>
+      </fieldset>
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
